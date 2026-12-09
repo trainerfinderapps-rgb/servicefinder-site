@@ -1,6 +1,6 @@
 <!doctype html>
-<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Service Finder: Terms of Service</title><style>:root{--bg:#fff;--fg:#1a1d21;--muted:#6b7280;--accent:#1F6FEB}
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Service Finder: Правила сервісу</title><style>:root{--bg:#fff;--fg:#1a1d21;--muted:#6b7280;--accent:#1F6FEB}
 @media(prefers-color-scheme:dark){:root{--bg:#0b0d10;--fg:#e8eaed;--muted:#9aa0a6;--accent:#4a8ff5}}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,Segoe UI,Roboto,sans-serif}
 main{max-width:720px;margin:0 auto;padding:24px 16px 64px}
@@ -46,6 +46,7 @@ h1{font-size:28px;margin:0 0 4px}h2{font-size:18px;margin:26px 0 4px}p{margin:0 
 </main><script>
 function show(){var l=(location.hash||'#uk').slice(1);if(!document.getElementById(l))l='uk';
 document.querySelectorAll('section').forEach(function(s){s.classList.toggle('on',s.id===l)});
-document.querySelectorAll('nav a').forEach(function(a){a.classList.toggle('on',a.dataset.l===l)});document.documentElement.lang=l}
+document.querySelectorAll('nav a').forEach(function(a){a.classList.toggle('on',a.dataset.l===l)});document.documentElement.lang=l;
+document.title='Service Finder: '+document.querySelector('#'+l+' h1').textContent}
 addEventListener('hashchange',show);show();
 </script></body></html>
