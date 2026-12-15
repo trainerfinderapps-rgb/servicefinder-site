@@ -1,6 +1,8 @@
 # GrandFix: website
 
-Static website for the GrandFix app, served by GitHub Pages from `main`. No build step.
+The GrandFix website now lives on the company domain, at https://findinolab.com/grandfix/, in the repository `trainerfinderapps-rgb/trainerfinder-site` (folder `grandfix/`). Make every change there.
+
+The pages in this repository only redirect old links (`trainerfinderapps-rgb.github.io/servicefinder-site/...`) to the same page on findinolab.com, keeping the language hash. Static, served by GitHub Pages from `main`, no build step.
 
 | Page | File |
 | --- | --- |
